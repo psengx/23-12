@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Font Awesome Практика</title>
+    <!-- Подключите Font Awesome через CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+
+    <style>
+        * {
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f8f9fa;
+        }
+        
+        section {
+            background: white;
+            border-radius: 10px;
+            padding: 25px;
+            margin-bottom: 30px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+        
+        h1 {
+            color: #2c3e50;
+            text-align: center;
+            margin-bottom: 40px;
+        }
+        
+        h2 {
+            color: #3498db;
+            border-bottom: 2px solid #eee;
+            padding-bottom: 10px;
+            margin-top: 0;
+        }
+        
+        .example {
+            padding: 15px;
+            background: #f8f9fa;
+            border-radius: 8px;
+            margin: 15px 0;
+        }
+        
+        .code {
+            background: #2c3e50;
+            color: #ecf0f1;
+            padding: 10px;
+            border-radius: 5px;
+            font-family: 'Courier New', monospace;
+            margin-top: 10px;
+        }
+        
+        .icon-row {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+        .download {
+            height: 100px;
+            width: 100px;
+        }
+        .download::after {
+            content: "\f0ed";
+            font-family: "Font Awesome 5 Free";
+            font-weight: 900; /* Для Solid иконок */
+            font-size: 50px;
+        }
+    </style>
+</head>
+<body>
+    <h1>🖌 Практическое задание: Font Awesome</h1>
+    <section id="block1">
+    <h2>1. Типы иконок</h2>
+    <p>Font Awesome предлагает несколько стилей иконок:</p>
+    
+    <div class="example">
+        <div class="icon-row">
+            <div>
+                <i class="fas fa-chess-knight fa-2x"></i>
+                <p>Solid (fas)</p>
+            </div>
+            <div>
+                <i class="far fa-chess-knight fa-2x"></i>
+                <p>Regular (far)</p>
+            </div>
+            <div>
+                <i class="fab fa-bluesky fa-2x"></i>
+                <p>Brands (fab)</p>
+            </div>
+        </div>
+        <div class="code">
+            &lt;i class="fas fa-chess-knight fa-2x">&lt;/i&gt;
+        </div>
+    </div>
+</section>
+
+<section id="block2">
+    <h2>2. Размеры иконок</h2>
+    <p>Можно настроить разные размеры иконок:</p>
+    
+    <div class="example">
+        <div class="icon-row">
+            <div>
+                <i class="fas fa-cat fa-lg"></i>
+                <p>fa-lg</p>
+            </div>
+            <div>
+                <i class="fas fa-cat fa-2x"></i>
+                <p>fa-2x</p>
+            </div>
+            <div>
+                <i class="fas fa-cat fa-3x"></i>
+                <p>fa-3x</p>
+            </div>
+            <div>
+                <i class="fas fa-cat fa-4x"></i>
+                <p>fa-4x</p>
+            </div>
+            <div>
+                <i class="fas fa-cat fa-5x"></i>
+                <p>fa-5x</p>
+            </div>
+        </div>
+        <div class="code">
+            &lt;i class="fas fa-cat fa-5x">&lt;/i&gt;
+        </div>
+    </div>
+</section>
+
+<section id="block3">
+    <h2>3. Иконки в списках</h2>
+    <p>Можно создать список с кастомными маркерами</p>
+    
+    <div class="example">
+        <ul class="fa-ul">
+            <li><span class="fa-li"><i class="fas fa-cow"></i></span>Купить молоко</li>
+            <li><span class="fa-li"><i class="fas fa-cat"></i></span>Покормить кота</li>
+            <li><span class="fa-li"><i class="fas fa-shower"></i></span>Принять душ</li>
+        </ul>
+        <div class="code">
+            &lt;li&gt;&lt;span class="fa-li"&gt;&lt;i class="fas fa-cow"&gt;&lt;/i&gt;&lt;/span>Купить молоко&lt;/li&gt;
+        </div>
+    </div>
+</section>
+
+<section id="block4">
+    <h2>4. Анимированные иконки</h2>
+    <p>Font Awesome позволяет анимировать иконки</p>
+    
+    <div class="example">
+        <div class="icon-row">
+            <div>
+                <i class="fas fa-cake-candles fa-spin fa-2x"></i>
+                <p>fa-spin</p>
+            </div>
+            <div>
+                <i class="fab fa-canadian-maple-leaf fa-pulse fa-2x"></i>
+                <p>fa-pulse</p>
+            </div>
+            <div>
+                <i class="fas fa-burst fa-shake fa-2x"></i>
+                <p>fa-shake</p>
+            </div>
+        </div>
+        <div class="code">
+            &lt;i class="fas fa-burst fa-shake fa-2x">&lt;/i&gt;
+        </div>
+    </div>
+</section>
+
+<section id="block5">
+    <h2>5. Трансформации иконок</h2>
+    <p>Font Awesome позволяет трансформировать иконки</p>
+    
+    <div class="example">
+        <div class="icon-row">
+            <div>
+                <i class="fas fa-cat fa-2x fa-rotate-90"></i>
+                <p>fa-rotate-90</p>
+            </div>
+            <div>
+                <i class="fas fa-cat fa-2x fa-rotate-180"></i>
+                <p>fa-rotate-180</p>
+            </div>
+            <div>
+                <i class="fas fa-cat fa-2x fa-rotate-270"></i>
+                <p>fa-rotate-270</p>
+            </div>
+            <div>
+                <i class="fas fa-cat fa-2x fa-flip-horizontal"></i>
+                <p>fa-flip-horizontal</p>
+            </div>
+            <div>
+                <i class="fas fa-cat fa-2x fa-flip-vertical"></i>
+                <p>fa-flip-vertical</p>
+            </div>
+        </div>
+        <div class="code">
+            &lt;i class="fas fa-cat fa-2x fa-flip-vertical">&lt;/i&gt;
+        </div>
+    </div>
+</section>
+
+<section id="block6">
+    <h2>6. Комбинированные иконки</h2>
+    <p>Font Awesome позволяет комбинировать иконки</p>
+    
+    <div class="example">
+        <div class="icon-row">
+            <div>
+                <span class="fa-stack fa-2x">
+                    <i class="fas fa-square fa-stack-2x"></i>
+                    <i class="fas fa-brain fa-stack-1x fa-inverse"></i>
+                </span>
+                <p>Фон + иконка сверху</p>
+            </div>
+            <div>
+                <i class="fas fa-cat fa-2x fa-border" style="--fa-border-padding: 0.5em; --fa-border-color: black"></i>
+                <p>Иконка в рамке</p>
+            </div>
+        </div>
+        <div class="code">
+            &lt;span class="fa-stack fa-2x"&gt;<br/>
+                    &lt;i class="fas fa-square fa-stack-2x"&gt;&lt;/i&gt;<br/>
+                    &lt;i class="fas fa-brain fa-stack-1x fa-inverse"&gt;&lt;/i&gt;<br/>
+            &lt;/span&gt;<br/><br/>
+            &lt;i class="fas fa-cat fa-2x fa-border" style="--fa-border-padding: 0.5em; --fa-border-color: black">&lt;/i&gt;
+        </div>
+    </div>
+</section>
+<section id="block7">
+    <h2>7. Иконки через CSS</h2>
+    <p>Можно добавить иконку через псевдоэлемент</p>
+    
+    <div class="example">
+        <div class="icon-row">
+            <div><button class="download"></button></div>
+        <div class="code">
+            .download::after {<br>
+            content: "\f0ed";<br>
+            font-family: "Font Awesome 5 Free";<br>
+            font-weight: 900; <br>
+            font-size: 50px;<br>
+        }
+        </div>
+    </div>
+</section>
+</body>
+</html>
